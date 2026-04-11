@@ -35,6 +35,26 @@
 5. Food.  
 6. Scams / **patterns** (trust peak).  
 7. Carry list → CTA (Instagram DM → itinerary PDF).
+8. Add **micro open loops every 30–60 sec** and resolve each within 30–120 sec.
+9. Maintain stake staircase: **time -> money -> comfort -> experience -> safety -> identity payoff**.
+
+---
+
+## 2.1 Storytelling marker map (playbook 0.1 compliance)
+
+Use inline tags in scripting/editing to enforce retention:
+- `[TENSION]` friction or risk line before information
+- `[OPEN_LOOP]` unresolved specific question/reveal
+- `[PAYOFF]` explicit resolution of a previous loop
+- `[BRIDGE]` momentum transition (not plain topic switch)
+- `[STAKE:time/money/comfort/experience/safety]`
+- `[RHYTHM_SHIFT]` intentional pace/tone/visual contrast reset
+
+Minimum requirements in this video:
+- At least **6** `[OPEN_LOOP]`
+- Every `[OPEN_LOOP]` must resolve with `[PAYOFF]`
+- At least one `[BRIDGE]` per major block
+- Visible stake staircase from early route mistakes to late safety and identity confidence
 
 ---
 
@@ -240,15 +260,15 @@ Delhi first trip: wrong monument order = money + energy leak. Same 10 places —
 **VISUAL (0–8s, high motion):** Metro train whip-pan; Chandni Chowk wire tangle 0.5s; India Gate crowd flash — **no** static establishing shot without VO (`ei-creative-spine-qc`). Optional: map zoom motion graphic.
 
 **NARRATION — seconds 0–8 (one beat only; matches on-screen cards):**  
-Delhi me sabse expensive mistake? Monuments ko random order me chase karna — ek hi din me traffic, queue, aur battery teenon collapse.
+[TENSION][STAKE:time] Delhi me sabse expensive mistake? Monuments ko random order me chase karna — ek hi din me traffic, queue, aur battery teenon collapse.
 
 **NARRATION — 8–25s (HOOK2 + compressed agenda + retention):**  
-Ek cheez aur jo log miss kar jaate hain: winter **pleasant** lagta hai calendar me — par **pollution spike** wala ek hafta poora mood flip kar deta hai. Isliye **kab** aana bahut jadya important hay
+[OPEN_LOOP][STAKE:comfort] Ek cheez aur jo log miss kar jaate hain: winter **pleasant** lagta hai calendar me — par **pollution spike** wala ek hafta poora mood flip kar deta hai. Isliye **kab** aana bahut jadya important hay
 
 **NARRATION — 25s–end Block 0 (TOC + honest frame + bridge):**  
-Aaj: **seasons**, **connectivity**, **stay zones**, phir **dus jagah** — **do rankings** — outsider Google energy vs local weekend rhythm. Phir **food**, **address** ke saath. **End me** **patterns** — station, cab, market — jo forums pe repeat hote hain; **kya bolke walk away**. Maine Delhi **kai baar** cover kiya; baaki **Maps + traveller reports** cross-check — **tickets/hours** apne week pe verify karna.
+[OPEN_LOOP] Aaj: **seasons**, **connectivity**, **stay zones**, phir **dus jagah** — **do rankings** — outsider Google energy vs local weekend rhythm. Phir **food**, **address** ke saath. **End me** **patterns** — station, cab, market — jo forums pe repeat hote hain; **kya bolke walk away**. Maine Delhi **kai baar** cover kiya; baaki **Maps + traveller reports** cross-check — **tickets/hours** apne week pe verify karna.
 
-Chaliye — pehle **kab aana hai**.
+[BRIDGE] Chaliye — pehle **kab aana hai**.
 
 **ON SCREEN:** See **First 5–8 seconds** table; then `Delhi • 2 rankings • Scams at end`
 
@@ -259,7 +279,7 @@ Chaliye — pehle **kab aana hai**.
 **VISUAL:** Lodhi Gardens morning jog silhouettes; Humayun tomb charbagh wide; split screen clear winter sky vs hazy November; monsoon traffic splash reflection.
 
 **NARRATION:**  
-Peak pleasant window broadly **mid-October se mid-March** — outdoor monuments comfortable, weddings-festivals busy, **hotel rates higher**, India Gate–Qutub–Red Fort weekends dense.
+[PAYOFF] Peak pleasant window broadly **mid-October se mid-March** — outdoor monuments comfortable, weddings-festivals busy, **hotel rates higher**, India Gate–Qutub–Red Fort weekends dense.
 
 Shoulder smart picks: **late September se very early October** — crowd abhi peak nahi, garmi ease ho rahi, bas monsoon exit clean hai ya nahi dekh lo. Doosra shoulder **late February–March** — Lodhi me spring vibe, photos clean; Holi week alag planning.
 
@@ -267,11 +287,11 @@ Shoulder smart picks: **late September se very early October** — crowd abhi pe
 
 Off-peak hard mode: **April–June** extreme heat — midday outdoor risky. **July–September** humidity + monsoon — sudden rain, traffic pain, shoes/socks reality.
 
-Peak pain callouts yaad rakhna: **Diwali week** aur **Christmas–New Year** — crowd + **tariff spike**. **Early November** pollution headlines common — plan me **museums / indoor / flexible evening** rakho. Summer me AC comfort cost + fatigue real hai.
+[TENSION][STAKE:money][STAKE:comfort] Peak pain callouts yaad rakhna: **Diwali week** aur **Christmas–New Year** — crowd + **tariff spike**. **Early November** pollution headlines common — plan me **museums / indoor / flexible evening** rakho. Summer me AC comfort cost + fatigue real hai.
 
 **ON SCREEN:** `Peak Oct–Mar • Shoulder Sep–Oct / Feb–Mar • AQI check Nov`
 
-**BRIDGE → travel:** `Season clear? Ab Dilli me ghusenge kaise — flight, rail, metro spine.`
+**BRIDGE → travel:** `[BRIDGE][RHYTHM_SHIFT] Season clear? Ab Dilli me ghusenge kaise — flight, rail, metro spine.`
 
 ---
 
@@ -280,7 +300,7 @@ Peak pain callouts yaad rakhna: **Diwali week** aur **Christmas–New Year** —
 **VISUAL:** IGI terminal exterior; Airport Express train; NDLS facade; Delhi Metro map animated wipe; e-rickshaw Old Delhi narrow lane.
 
 **NARRATION:**  
-Flight: **Indira Gandhi International — T1/T3**. Airport Express ya app cab — **prepaid** sirf **official** counter/signage se; koi random "helper" bags na uthaye.
+[PAYOFF] Flight: **Indira Gandhi International — T1/T3**. Airport Express ya app cab — **prepaid** sirf **official** counter/signage se; koi random "helper" bags na uthaye.
 
 Train: **New Delhi NDLS**, **Hazrat Nizamuddin**, **Old Delhi**, **Anand Vihar** — **hotel side** choose karo: CP/Paharganj wale NDLS se connect; South sleep ke liye Nizamuddin practical ho sakta hai; East corridor Anand Vihar.
 
@@ -288,13 +308,13 @@ Bus: **ISBT Kashmere Gate / Anand Vihar** — long distance; last mile metro ya 
 
 Metro hi **backbone** hai first-timer ke liye. Rush **9–11** aur **6–8** avoid karo agar heavy bags hain.
 
-Cab auto: Uber-Ola; Old Delhi inner lanes me **e-rickshaw** useful. **Pehle fixed fare** lock karo — "baad me dekhenge" mat chhodna.
+[TENSION][STAKE:money] Cab auto: Uber-Ola; Old Delhi inner lanes me **e-rickshaw** useful. **Pehle fixed fare** lock karo — "baad me dekhenge" mat chhodna.
 
 Trip length: **minimum teen raat** — Old Delhi + central + ek South day. **Paanch raat** agar Akshardham depth, Lodhi–Hauz evenings, aur slow nights chahiye. Agra day trip alag episode — yahan sirf one-liner: possible but separate planning.
 
 **ON SCREEN:** `3 nights min • 5 nights relaxed • Metro = backbone`
 
-**BRIDGE → hotel:** `Ab sone ki jagah — kaunsa corridor book karna hai taaki metro, not brochure, jeete.`
+**BRIDGE → hotel:** `[BRIDGE] Ab sone ki jagah — kaunsa corridor book karna hai taaki metro, not brochure, jeete.`
 
 ---
 
@@ -315,11 +335,11 @@ Stay zones short me:
 
 Book: **OTA** pe compare + cancellation read karo; boutique ho to **direct**. Reviews **recent** padho — lift, hot water, street noise.
 
-Comfort band realistic: mid-range **3 star feel**, **peak weekend CP/South** roughly **3500 se 8000 rupees** per night; **off-peak weekday** ya thoda **outer** CP **2000 se 4500** range possible. Festival week me adjust kar lena.
+[TENSION][STAKE:money] Comfort band realistic: mid-range **3 star feel**, **peak weekend CP/South** roughly **3500 se 8000 rupees** per night; **off-peak weekday** ya thoda **outer** CP **2000 se 4500** range possible. Festival week me adjust kar lena.
 
 **ON SCREEN:** `CP • South • Karol/Paharganj budget • ₹3.5k–₹8k peak`
 
-**BRIDGE → places:** `Ab dus jagah — pehle woh order jo first-timer Google pe zyada chase karta hai.`
+**BRIDGE → places:** `[OPEN_LOOP][BRIDGE] Ab dus jagah — pehle woh order jo first-timer Google pe zyada chase karta hai.`
 
 ---
 
@@ -352,7 +372,7 @@ Ab **dus jagah** — pehle **outsider / first-trip review energy** order:
 
 **ON SCREEN:** `Outsider order 1–10` (chyron list as VO speaks)
 
-**BRIDGE → local sort:** `Wahi dus — ab Dilli wala weekend priority; farq samajh aa jayega cherry-pick me.`
+**BRIDGE → local sort:** `[OPEN_LOOP][BRIDGE][RHYTHM_SHIFT] Wahi dus — ab Dilli wala weekend priority; farq samajh aa jayega cherry-pick me.`
 
 ---
 
@@ -383,11 +403,11 @@ Ab **same dus**, lekin **local repeat-visit love** order — farq samajh aayega:
 
 **Dus — Lotus Temple.** Peaceful pretty — locals jate hain, par frequency Jama–Lodhi jaisi repeat nahi.
 
-Outsider list **photo-tick** optimize karti hai; local list **weekly rhythm**. Smart trip **dono se cherry-pick** karta hai.
+[PAYOFF][STAKE:experience] Outsider list **photo-tick** optimize karti hai; local list **weekly rhythm**. Smart trip **dono se cherry-pick** karta hai.
 
 **ON SCREEN:** `Same 10 • Local weekend order`
 
-**BRIDGE → food:** `Ab pet — local pins, naam + dish + address; Maps pin travel se pehle verify.`
+**BRIDGE → food:** `[BRIDGE] Ab pet — local pins, naam + dish + address; Maps pin travel se pehle verify.`
 
 ---
 
@@ -396,6 +416,7 @@ Outsider list **photo-tick** optimize karti hai; local list **weekly rhythm**. S
 **VISUAL:** Karim plate smoke; dahi bhalla bowl; paratha fry; jalebi coil; butter chicken; stuffed kulfi; Andhra thali steel; chole bhature; kathi roll; falooda glass.
 
 **NARRATION:**  
+[RHYTHM_SHIFT][PAYOFF] 
 Food — **local-first**, addresses ke saath; travel se pehle **Maps pin verify** kar lena.
 
 **Karim’s ya Al Jawahar** — Jama Masjid area, **Matia Mahal road, Old Delhi** — lunch ya dinner: **mutton korma, seekh, naan**.
@@ -420,7 +441,7 @@ Food — **local-first**, addresses ke saath; travel se pehle **Maps pin verify*
 
 **ON SCREEN:** `10 food pins • verify on Maps`
 
-**BRIDGE → safety:** `Ab trust segment — **patterns** jo repeat hote hain; serious tone, imperative steps.`
+**BRIDGE → safety:** `[OPEN_LOOP][BRIDGE][RHYTHM_SHIFT] Ab trust segment — **patterns** jo repeat hote hain; serious tone, imperative steps.`
 
 ---
 
@@ -429,6 +450,7 @@ Food — **local-first**, addresses ke saath; travel se pehle **Maps pin verify*
 **VISUAL:** Railway station exterior calm; taxi dashboard; crowded India Gate with safe pocket habits (positive modeling); abstract “fake office” crossed; gem shop door blurred.
 
 **NARRATION:**  
+[PAYOFF][STAKE:safety] 
 Ab **trust segment** — ye **behaviour patterns** forums aur travel reports me repeat hote hain; kisi ek dukan ka naam nahi, **repeat script** samajhna (`2.2.1` pattern-first):
 
 **Hotel closed / shifted / burned** — driver ya agent booking invalid bolke **commission hotel** le jata hai. **Hotel ko call/WhatsApp**; map pin match; bolo **"hum prepaid confirm karke aa rahe hain, seedha wahi."**
@@ -453,7 +475,7 @@ Ab **trust segment** — ye **behaviour patterns** forums aur travel reports me 
 
 **ON SCREEN:** `Patterns • say this + walk away`
 
-**BRIDGE → pack:** `Ab bag — weather, AQI, shoes, UPI; phir close.`
+**BRIDGE → pack:** `[BRIDGE] Ab bag — weather, AQI, shoes, UPI; phir close.`
 
 ---
 
@@ -474,7 +496,7 @@ Money: **UPI dominant**; lane vendors ke liye **chhota cash**.
 
 Metro: card/app **recharge sanity**; soft copy ID rakho.
 
-Close: agar ye Delhi plan useful laga ho to **share** karo, **follow** karo — **Instagram DM pe "DELHI PDF"** likho. Main **day-by-day itinerary, map order, food pins, aur scam one-pager** bhejunga — free. Milte hain next city guide me — **khayal rakhna, Dilli me plan = peace.**
+[PAYOFF][STAKE:identity] Close: agar ye Delhi plan useful laga ho to **share** karo, **follow** karo — **Instagram DM pe "DELHI PDF"** likho. Main **day-by-day itinerary, map order, food pins, aur scam one-pager** bhejunga — free. Ab aap random tourist mode me nahi, Delhi ko local-first plan se execute kar sakte ho. Milte hain next city guide me — **khayal rakhna, Dilli me plan = peace.**
 
 **ON SCREEN:** `DM: DELHI PDF • Itinerary + map + scams sheet`
 
@@ -588,6 +610,11 @@ Delhi first trip: wrong monument order = money + energy leak. Same 10 places —
 - [ ] Scams: **pattern-first** VO; **avoid** steps imperative (`ei-city-intel-research-qc`).  
 - [ ] Description **line 1–3** = cold-open mirror; compliance line for rankings.  
 - [ ] CTA + 3 titles + full description + tags + 2 seeds.  
+- [ ] Hook quality passes 3 levels: title match + visual/audio proof + click-emotion reaffirmation.
+- [ ] At least 6 `[OPEN_LOOP]` markers exist and each resolves with `[PAYOFF]`.
+- [ ] Each major block includes one `[BRIDGE]` line with momentum language.
+- [ ] Stake staircase is visible: time -> money -> comfort -> experience -> safety -> identity.
+- [ ] Rhythm shift occurs at least every 45–60 sec (`[RHYTHM_SHIFT]` markers in script/edit map).
 - [ ] If ads: see `business/3.1_ads_strategy.md` + `2.2.1_playbook_updated.md` — 15–30s cut, conversion goal, UTM on PDF link.
 
 ---
